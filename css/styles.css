@@ -1128,3 +1128,27 @@ ol {
     transform: none !important;
   }
 }
+
+/* Portfolio conversion-focused enhancements */
+.case__feature-visual { margin: 1.5rem 0; }
+.case__feature-visual img, .shot--featured img { width: 100%; height: auto; display: block; border-radius: 18px; }
+.case__visual-note { margin: .65rem 0 0; font-size: .85rem; opacity: .7; }
+.shot--featured { width: 100%; max-width: 760px; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+.project-cta { padding-top: 0; }
+.project-cta__panel { display: grid; grid-template-columns: minmax(0,1.5fr) minmax(220px,.5fr); gap: 2rem; align-items: center; padding: clamp(1.5rem,4vw,3rem); border: 1px solid var(--line, rgba(255,255,255,.12)); border-radius: 24px; background: var(--surface, rgba(255,255,255,.04)); }
+.project-cta__panel h2 { margin-top: .25rem; }
+.project-cta__actions { display: flex; flex-direction: column; gap: .75rem; align-items: stretch; }
+.project-cta__actions .btn { text-align: center; justify-content: center; }
+@media (max-width: 760px) { .project-cta__panel { grid-template-columns: 1fr; } }
+
+/* Featured enterprise case study screenshot */
+.case__shots--supporting {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 920px;
+}
+
+@media (max-width: 720px) {
+  .case__shots--supporting {
+    grid-template-columns: 1fr;
+  }
+}
