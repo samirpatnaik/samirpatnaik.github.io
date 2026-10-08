@@ -129,6 +129,18 @@
 
   const escapeAttr = (value) => escapeHtml(value).replaceAll("'", "&#39;");
 
+  const getProjectUrl = (value) => {
+    if (typeof value !== "string" || !value.trim()) return "";
+    try {
+      const url = new URL(value.trim());
+      return url.protocol === "http:" || url.protocol === "https:"
+        ? url.href
+        : "";
+    } catch {
+      return "";
+    }
+  };
+
   const filteredProjects = () => {
     if (activeFilter === "all") return allProjects;
     return allProjects.filter((project) => project.category === activeFilter);
@@ -145,21 +157,26 @@
         const label = escapeHtml(project.label);
         const thumb = escapeAttr(project.thumb);
         const full = escapeAttr(project.full);
+        const projectUrl = getProjectUrl(project.url);
         return `
-          <button
-            type="button"
-            class="project-card"
-            data-lightbox-src="${full}"
-            data-lightbox-alt="${title}"
-          >
-            <span class="project-card__media">
-              <img src="${thumb}" alt="${title}" width="400" height="300" loading="lazy" decoding="async">
-            </span>
-            <span class="project-card__meta">
+          <article class="project-card">
+            <button
+              type="button"
+              class="project-card__image-trigger"
+              data-lightbox-src="${full}"
+              data-lightbox-alt="${title}"
+              aria-label="View screenshot for ${title}"
+            >
+              <span class="project-card__media">
+                <img src="${thumb}" alt="${title}" width="400" height="300" loading="lazy" decoding="async">
+              </span>
+            </button>
+            <div class="project-card__meta">
               <span class="project-card__label">${label}</span>
               <span class="project-card__title">${title}</span>
-            </span>
-          </button>
+              ${projectUrl ? `<a class="project-card__link" href="${escapeAttr(projectUrl)}" target="_blank" rel="noopener noreferrer">View Project <span aria-hidden="true">↗</span></a>` : ""}
+            </div>
+          </article>
         `;
       })
       .join("");
@@ -186,7 +203,7 @@
       filters.querySelectorAll("[data-filter]").forEach((item) => {
         const selected = item === button;
         item.classList.toggle("is-active", selected);
-        item.setAttribute("aria-selected", selected ? "true" : "false");
+        item.setAttribute("aria-pressed", selected ? "true" : "false");
       });
 
       renderProjects();
