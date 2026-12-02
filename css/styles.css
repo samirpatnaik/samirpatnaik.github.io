@@ -1091,6 +1091,12 @@ ol {
   object-position: top center;
 }
 
+.project-card--contain-image .project-card__media img {
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #071014;
+}
+
 .project-card__meta {
   display: grid;
   gap: 0.2rem;

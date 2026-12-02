@@ -158,8 +158,10 @@
         const thumb = escapeAttr(project.thumb);
         const full = escapeAttr(project.full);
         const projectUrl = getProjectUrl(project.url);
+        const imageFitClass =
+          project.imageFit === "contain" ? " project-card--contain-image" : "";
         return `
-          <article class="project-card">
+          <article class="project-card${imageFitClass}">
             <button
               type="button"
               class="project-card__image-trigger"
