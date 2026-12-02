@@ -841,49 +841,6 @@ ol {
   margin-inline: auto;
 }
 
-.case__tech {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-  margin: 1rem 0;
-}
-
-.case__tech span {
-  padding: 0.25rem 0.55rem;
-  border: 1px solid rgba(95, 212, 192, 0.24);
-  border-radius: 999px;
-  color: var(--accent-strong);
-  background: var(--accent-soft);
-  font-size: 0.78rem;
-  line-height: 1.4;
-}
-
-.mean-architecture {
-  display: grid;
-  align-content: center;
-  gap: 0.5rem;
-  min-height: 100%;
-  padding: 1rem;
-  border: 1px solid var(--line);
-  border-radius: 0.45rem;
-  background: rgba(7, 16, 20, 0.48);
-  text-align: center;
-}
-
-.mean-architecture__node {
-  padding: 0.7rem 0.8rem;
-  border: 1px solid rgba(95, 212, 192, 0.2);
-  border-radius: 0.35rem;
-  background: var(--bg-soft);
-  color: var(--ink);
-  font-size: 0.88rem;
-}
-
-.mean-architecture__connector {
-  color: var(--accent-strong);
-  font-size: 0.78rem;
-}
-
 @media (min-width: 1020px) {
   #work .work__list--featured {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -893,32 +850,8 @@ ol {
     grid-column: 1 / -1;
   }
 
-  #work .case--mean {
+  #work .case--workforce {
     grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: minmax(0, 1.1fr) minmax(16rem, 0.9fr);
-    grid-template-areas:
-      "tag tag"
-      "title visual"
-      "summary visual"
-      "tech visual"
-      "meta meta";
-    align-items: start;
-    column-gap: 2rem;
-  }
-
-  #work .case--mean .case__tag { grid-area: tag; }
-  #work .case--mean h4 { grid-area: title; }
-  #work .case--mean .case__summary { grid-area: summary; }
-  #work .case--mean .case__tech { grid-area: tech; }
-  #work .case--mean .mean-architecture { grid-area: visual; }
-  #work .case--mean .case__meta { grid-area: meta; }
-}
-
-@media (max-width: 1019px) {
-  #work .case--mean {
-    display: grid;
-    gap: 0.25rem;
   }
 }
 
@@ -961,6 +894,18 @@ ol {
   margin: 1.35rem 0 0.25rem;
 }
 
+.case__shots--workforce .shot {
+  height: fit-content;
+  align-self: start;
+}
+
+.case__shots--workforce .shot img {
+  display: block;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
 .shot {
   display: block;
   width: 100%;
@@ -997,6 +942,12 @@ ol {
   }
 }
 
+@media (min-width: 721px) and (max-width: 1019px) {
+  .case__shots--workforce {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .case__meta {
   display: grid;
   gap: 1rem;
@@ -1021,6 +972,12 @@ ol {
 .case__meta dd {
   margin: 0;
   color: var(--muted);
+}
+
+.case__project-link {
+  margin: 1rem 0 0;
+  font-size: 0.92rem;
+  font-weight: 600;
 }
 
 /* Projects gallery */
