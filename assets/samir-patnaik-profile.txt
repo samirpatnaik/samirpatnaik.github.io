@@ -1,0 +1,45 @@
+SAMIR KUMAR PATNAIK
+Senior Full-Stack Developer | Angular & MEAN Stack | WordPress & WooCommerce
+
+Bhubaneswar, Odisha, India
+Email: samir_patnaik@hotmail.com
+Portfolio: https://samirpatnaik.github.io/
+GitHub: https://github.com/samirpatnaik
+LinkedIn: https://www.linkedin.com/in/samir-kumar-patnaik
+
+PROFESSIONAL SUMMARY
+Senior full-stack developer with 12+ years of experience building, modernizing, and maintaining web applications, enterprise interfaces, business websites, and eCommerce solutions. Strong hands-on experience across Angular, TypeScript, JavaScript, RxJS, Node.js, Express.js, REST APIs, MongoDB, WordPress, WooCommerce, PHP, and MySQL. Experienced in remote delivery, cross-functional collaboration, end-to-end feature ownership, troubleshooting, and ongoing product improvements.
+
+CORE TECHNICAL SKILLS
+Frontend: Angular, TypeScript, JavaScript, RxJS, HTML5, CSS3, Bootstrap
+Backend: Node.js, Express.js, REST APIs
+Databases: MongoDB, Mongoose, MySQL
+CMS & Commerce: WordPress, WooCommerce, PHP
+Tools & Workflow: Git, GitHub, Azure DevOps, Jira, VS Code
+Practices: Responsive UI, API integration, form validation, debugging, testing, maintainable architecture, AI-assisted development
+
+SELECTED PROJECTS
+Workforce — Employee & Task Management
+A full-stack workforce management application built with Angular 22, TypeScript, Signals, RxJS, Reactive Forms, Node.js, Express, MongoDB, and Mongoose. Includes employee and task workflows, REST APIs, validation, pagination, and standardized error handling.
+Repository: https://github.com/samirpatnaik/employee-task-management
+
+Enterprise Retail Platform — Angular & TypeScript
+Contributed to a US enterprise retail platform (March 2022–July 2026), delivering Angular features, reusable UI patterns, REST API integrations, issue resolution, and ongoing enhancements in a remote team environment.
+
+WordPress & WooCommerce Client Solutions
+Delivered business websites and eCommerce solutions for international clients, including custom themes and plugins, storefront workflows, third-party integrations, maintenance, and performance improvements.
+
+PROFESSIONAL EXPERIENCE
+Senior Software Developer — NSR Information System
+Client: Upshop, US enterprise retail | Remote | Mar 2022–Jul 2026
+Angular UI Developer — US Fintech Startup | Remote | Feb 2021–Feb 2022
+Freelance Full-Stack & CMS Developer | Remote / Global clients | Jul 2019–Jan 2021; Mar 2016–Dec 2018
+Team Leader – Web Development — Maxim Solution Provider | Apr 2013–Feb 2016
+Senior Web Programmer / Programmer — Maxim Solution Provider and E-Softech System | May 2003–Mar 2013
+
+EDUCATION & CREDENTIALS
+IBM Application Developer Certification (IBM-ACE)
+Bachelor of Commerce (B.Com), Utkal University
+
+AVAILABILITY
+Open to suitable freelance projects and remote full-stack development opportunities.
